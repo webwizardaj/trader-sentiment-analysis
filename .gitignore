@@ -1,0 +1,6 @@
+anaconda_projects/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.pyc
+.virtual_documents/
